@@ -153,13 +153,13 @@ ul li a {
 }
 
 .header-search img {
-   width: 35px;
-   height: 35px;
+   width: 31px;
+   height: 31px;
 }
 
 .notifications-icon{
-    width: 35px;
-    height: 35px;
+    width: 31px;
+    height: 31px;
 }
 
 .header-title{
@@ -179,7 +179,7 @@ ul li a {
 }
 
 .username {
-    font-size: 15px;
+    font-size: 13px;
     font-family: 'Heavitas';
     color: #000000;
 
@@ -210,7 +210,7 @@ ul li a {
 
 .introduction p{
     font-family: 'Heavitas';
-    font-size: 15px;
+    font-size: 13px;
      
 }
 
